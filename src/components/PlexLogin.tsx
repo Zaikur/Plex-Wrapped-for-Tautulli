@@ -121,9 +121,6 @@ export const PlexLogin = ({ serverName, initialError, pending = false, onSignedI
 
         {error && <p className="mt-6 text-sm text-destructive">{error}</p>}
 
-        <p className="text-xs text-muted-foreground/70 mt-8">
-          The first Plex account to sign in claims the admin account. Other viewers need a matching Tautulli user.
-        </p>
       </motion.div>
 
       <HeroScreen />

@@ -386,7 +386,6 @@ export const WrappedReport = ({ publicConfig, session, onRefresh }: WrappedRepor
           Preview as viewer: {previewAsViewer ? "On" : "Off"}
         </Button>
       )}
-      {sharedView && <p className="text-xs text-muted-foreground">Shared totals · Personal details and locations are hidden</p>}
     </div>
   );
 
